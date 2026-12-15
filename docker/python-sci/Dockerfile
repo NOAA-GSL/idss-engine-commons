@@ -41,7 +41,7 @@ RUN pip3 install --no-cache \
     requests==2.32.5 \
     flask==3.1.3 \
     flask-cors==6.0.2 \
-    flask-compress==1.23 \
+    flask-compress==1.26 \
     pint==0.25 \
     pint-xarray==0.6.1 \
     python-dateutil==2.9.0 \
@@ -55,7 +55,7 @@ RUN pip3 install --no-cache \
     h5py==3.15.1 \
     pyproj==3.7.2 \
     shapely==2.1.2 \
-    pillow==12.3.0 \
+    pillow==13.0.0 \
     scipy==1.17.1 \
     zarr==3.1.5 \
     dask==2026.1.2 \
